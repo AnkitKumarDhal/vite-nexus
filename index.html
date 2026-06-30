@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Challenge Project CP-2" />
+    <title>Challenge Project CP-2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      as="style"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+    />
+  </head>
+  <body>
+    <header>
+      <button id="theme-toggle" aria-label="Toggle dark/light mode">🌙</button>
+      <p id="notices-header">Notices</p>
+      <button id="add-button" aria-label="Add Notice">+ Add</button>
+    </header>
+    <main>
+      <section id="search-section">
+        <input
+          type="text"
+          name="search"
+          id="search"
+          placeholder="Search Notices..."
+          aria-label="Search Notices..."
+        />
+      </section>
+      <section id="filter-tabs">
+        <div
+          id="department-filters"
+          role="tablist"
+          aria-label="Filter by department"
+        >
+          <button role="tab" aria-selected="true">All</button>
+          <button role="tab" aria-selected="false">CSE</button>
+          <button role="tab" aria-selected="false">IT</button>
+          <button role="tab" aria-selected="false">BioTech</button>
+          <button role="tab" aria-selected="false">ECE</button>
+          <button role="tab" aria-selected="false">EIE</button>
+          <button role="tab" aria-selected="false">Comp. Engg.</button>
+        </div>
+        <div id="sorting-options">
+          <select name="sorting" id="sorting" aria-label="Sort notices">
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+            <option value="alphabetical">Alphabetical</option>
+          </select>
+        </div>
+      </section>
+      <section id="notice-cards">
+        <div id="list" aria-live="polite"></div>
+      </section>
+    </main>
+    <script src="/src/main.ts" type="module"></script>
+  </body>
+</html>
